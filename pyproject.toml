@@ -4,7 +4,7 @@ build-backend = "setuptools.backends.legacy:build"
 
 [project]
 name = "agilent82357b"
-version = "0.1.0"
+version = "1.0.0"
 description = "Pure-Python PyVISA-compatible driver for Agilent 82357B USB-GPIB adapter (macOS arm64)"
 requires-python = ">=3.10"
 dependencies = [
